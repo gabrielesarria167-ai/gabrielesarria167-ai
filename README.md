@@ -1,16 +1,13 @@
-## Hi there 👋
+$ whoami
+gabriele
 
-<!--
-**gabrielesarria167-ai/gabrielesarria167-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+$ cat about.txt
+studies:    electronics + programming
+location:   Italy
+fuel:       coffee
+supervisor: one black cat
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+$ ls projects/
+sartech/      # repair service website
+key-tracker/  # DIY, work in progress
+phone-parts/  # flipping side hustle
